@@ -2,22 +2,41 @@
   "id": "tau.images-openai",
   "name": "OpenAI 图片",
   "description": "用 OpenAI 图像模型生成图片，或在参考图上修改，结果直接用在聊天、文档和白板里。",
-  "categories": ["ai"],
-  "keywords": ["图片生成", "OpenAI"],
+  "categories": [
+    "ai"
+  ],
+  "requires": [
+    "ai"
+  ],
+  "keywords": [
+    "图片生成",
+    "OpenAI"
+  ],
   "i18n": {
     "zh-TW": {
       "name": "OpenAI 圖片",
       "description": "使用 OpenAI 圖像模型生成圖片，或以參考圖進行修改，結果可直接用於對話、文件與白板。",
-      "keywords": ["圖片生成", "OpenAI"]
+      "keywords": [
+        "圖片生成",
+        "OpenAI"
+      ]
     },
     "en-US": {
       "name": "OpenAI Images",
       "description": "Generate images or edit reference images with OpenAI image models for use in chat, documents, and whiteboards.",
-      "keywords": ["image generation", "image editing", "OpenAI"]
+      "keywords": [
+        "image generation",
+        "image editing",
+        "OpenAI"
+      ]
     }
   },
-  "locales": ["zh-CN", "zh-TW", "en-US"],
-  "version": "0.2.14",
+  "locales": [
+    "zh-CN",
+    "zh-TW",
+    "en-US"
+  ],
+  "version": "0.2.15",
   "targets": {
     "desktop": {
       "minAppVersion": "0.68.0"

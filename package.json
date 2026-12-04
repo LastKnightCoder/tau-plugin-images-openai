@@ -1,6 +1,6 @@
 {
   "name": "tau-plugin-images-openai",
-  "version": "0.2.14",
+  "version": "0.2.15",
   "license": "MIT",
   "private": true,
   "type": "module",
@@ -23,7 +23,7 @@
     "install:local": "node install-local.mjs"
   },
   "dependencies": {
-    "@tau/plugins": "npm:@xiongtao.xt/tau-plugins@0.63.0",
+    "@tau/plugins": "npm:@xiongtao.xt/tau-plugins@0.73.0",
     "@tau/ui": "npm:@xiongtao.xt/tau-ui@0.7.1",
     "react": "19.2.0",
     "react-dom": "19.2.0"
